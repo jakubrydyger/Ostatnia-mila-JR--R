@@ -22,3 +22,5 @@ npm start
 # Dane do logowania:
 # Email	  kurier@test.com
 # Hasło	  haslo123
+
+----------------------------------------------------
