@@ -2,8 +2,11 @@
 
 # Włączenie backend, w kolejności:
 cd backend
+
 pip install -r requirements.txt
+
 python init_db.py
+
 uvicorn app.main:app --reload
 
 # Backend działa na: http://localhost:8000
