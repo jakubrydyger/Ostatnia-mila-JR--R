@@ -12,7 +12,9 @@ uvicorn app.main:app --reload
 
 # Włączenie frontend, w kolejności:
 cd frontend
+
 npm install
+
 npm start
 
 # Frontend działa na: http://localhost:3000
